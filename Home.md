@@ -10,3 +10,4 @@
 
 - Add a URL to `src/main/scala/com/mogproject/mogami/frontend/FrontendSettings.scala`.
 - Update `ABOUT_CONTENT` in `src/main/scala/com/mogproject/mogami/frontend/view/i18n/MessagesJapanese.scala` and `src/main/scala/com/mogproject/mogami/frontend/view/i18n/MessagesEnglish.scala`.
+- Update license information: https://github.com/mogproject/mog-playground/wiki/Licenses
